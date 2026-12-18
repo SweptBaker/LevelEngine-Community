@@ -1,0 +1,323 @@
+.messenger-inbox,
+.messenger-thread {
+    max-width: 980px;
+    border-radius: 20px;
+    background: var(--surface);
+}
+
+.messenger-inbox {
+    padding: clamp(12px, 2vw, 24px);
+}
+
+.messenger-inbox-header,
+.messenger-thread-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.messenger-inbox-header {
+    padding-bottom: 14px;
+}
+
+.messenger-inbox-header h2 {
+    color: var(--text);
+    font-size: 1.25rem;
+    letter-spacing: -.025em;
+}
+
+.messenger-search {
+    margin-bottom: 12px;
+}
+
+.messenger-search input {
+    min-height: 44px;
+    padding-inline: 14px;
+    border-radius: 12px;
+    background: var(--bg);
+}
+
+.messenger-inbox-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.messenger-inbox-row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto 8px;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    color: var(--text);
+}
+
+.messenger-inbox-row:hover,
+.messenger-inbox-row:focus-visible {
+    color: var(--text);
+    border-color: var(--line);
+    background: var(--raised);
+}
+
+.messenger-inbox-row.is-unread {
+    background: var(--raised);
+}
+
+.messenger-inbox-row .avatar,
+.messenger-peer .avatar {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    font-size: 1rem;
+}
+
+.messenger-row-copy {
+    display: grid;
+    min-width: 0;
+    gap: 2px;
+}
+
+.messenger-row-copy strong,
+.messenger-row-preview {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.messenger-row-preview,
+.messenger-inbox-row time {
+    color: var(--muted);
+    font-size: .81rem;
+}
+
+.is-unread .messenger-row-preview {
+    color: var(--text);
+    font-weight: 650;
+}
+
+.messenger-unread {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.messenger-thread {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.messenger-thread-header {
+    justify-content: flex-start;
+    padding: 12px clamp(12px, 2vw, 22px);
+    border-bottom: 1px solid var(--line);
+}
+
+.messenger-back,
+.messenger-peer {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+}
+
+.messenger-back {
+    flex: none;
+    color: var(--muted);
+    font-size: .82rem;
+    font-weight: 650;
+}
+
+.messenger-back span {
+    font-size: 1.3rem;
+    color: var(--accent);
+}
+
+.messenger-peer {
+    min-width: 0;
+    padding-inline-start: 12px;
+    border-inline-start: 1px solid var(--line);
+}
+
+.messenger-peer h1 {
+    overflow: hidden;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.messenger-thread .message-history {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 9px 12px 0;
+    font-size: .82rem;
+}
+
+.messenger-thread .message-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: clamp(180px, 56dvh, 660px);
+    min-height: 0;
+    max-height: none;
+    padding: 14px clamp(12px, 3vw, 24px);
+    scrollbar-color: var(--line) transparent;
+}
+
+.messenger-thread .message-list > :first-child {
+    margin-block-start: auto;
+}
+
+.messenger-thread .message-list > .empty {
+    margin: auto;
+}
+
+.messenger-thread .message {
+    position: relative;
+    align-self: flex-start;
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: max-content;
+    max-width: min(82%, 680px);
+    min-width: 0;
+    padding: 0 0 0 34px;
+    border: 0;
+    background: transparent;
+}
+
+.messenger-thread .message.mine {
+    align-self: flex-end;
+    align-items: flex-end;
+    padding: 0;
+}
+
+.messenger-thread .byline {
+    min-width: 0;
+}
+
+.messenger-thread .byline > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 1px 8px;
+}
+
+.messenger-thread .byline a {
+    overflow-wrap: anywhere;
+}
+
+.messenger-thread .mine .byline a {
+    font-size: .76rem;
+}
+
+.messenger-thread .byline .avatar {
+    position: absolute;
+    inset: 18px auto auto 0;
+    width: 28px;
+    height: 28px;
+}
+
+.messenger-thread .mine .byline .avatar {
+    display: none;
+}
+
+.messenger-thread .message-text {
+    min-width: 0;
+    max-width: 100%;
+    margin: 3px 0 0;
+    padding: 9px 13px;
+    border-radius: 6px 17px 17px 17px;
+    background: var(--raised);
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.messenger-thread .mine .message-text {
+    border-radius: 17px 6px 17px 17px;
+    background: #653717;
+    color: #fff5ed;
+}
+
+.messenger-thread .message-quote {
+    max-width: 100%;
+    border-radius: 0 9px 9px 0;
+    padding: 6px 9px;
+}
+
+.messenger-thread .message-tools {
+    flex-wrap: wrap;
+    gap: 0 10px;
+}
+
+.messenger-thread .message-tools button.text-action,
+.messenger-thread .message-tools summary {
+    padding-block: 5px;
+}
+
+.messenger-thread .message-compose {
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin: 0;
+    padding: 11px clamp(12px, 2vw, 22px);
+    border-top: 1px solid var(--line);
+}
+
+.messenger-thread .message-compose textarea {
+    min-height: 46px;
+    padding-inline: 14px;
+    border-radius: 14px;
+    background: var(--bg);
+    resize: vertical;
+}
+
+.messenger-thread .message-compose > .button {
+    min-height: 46px;
+}
+
+.messenger-thread > .muted,
+.messenger-thread > .empty {
+    padding: 12px;
+}
+
+.messenger-inbox [hidden],
+.messenger-thread [hidden] {
+    display: none;
+}
+
+.messenger-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+@media (max-width: 670px) {
+    .messenger-thread .message-list {
+        height: clamp(156px, calc(100dvh - 235px), 660px);
+    }
+
+    .messenger-thread .message {
+        max-width: 90%;
+    }
+
+    .messenger-inbox-row {
+        padding-inline: 6px;
+        gap: 8px;
+    }
+
+    .messenger-thread .message-compose textarea,
+    .messenger-search input {
+        font-size: 16px;
+    }
+}

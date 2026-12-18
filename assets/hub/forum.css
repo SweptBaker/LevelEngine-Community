@@ -1,0 +1,801 @@
+.lf-public {
+    --lf-space: clamp(12px, 2vw, 20px);
+    --lf-accent-soft: color-mix(in srgb, var(--accent) 14%, var(--raised));
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.lf-public :is(.lf-post, .lf-editor) {
+    scroll-margin-top: 78px;
+}
+
+.lf-page-heading h1 {
+    font-size: clamp(30px, 3.7vw, 48px);
+    font-weight: 800;
+    letter-spacing: -.045em;
+}
+
+.lf-page-heading p {
+    max-width: 72ch;
+    margin-top: 7px;
+    color: var(--muted);
+}
+
+.lf-eyebrow,
+.lf-sr {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.lf-icon {
+    width: 17px;
+    height: 17px;
+    flex: none;
+    vertical-align: middle;
+}
+
+.lf-crumbs,
+.lf-toolbar,
+.lf-notice,
+.lf-text-link,
+.lf-pages,
+.lf-pages > div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.lf-crumbs {
+    font-size: .85rem;
+    color: var(--muted);
+}
+
+.lf-crumbs .lf-icon {
+    width: 12px;
+    height: 12px;
+}
+
+.lf-crumbs span {
+    color: var(--text);
+}
+
+.lf-toolbar {
+    justify-content: space-between;
+    padding-block: 2px;
+}
+
+.lf-toolbar nav {
+    margin: 0;
+}
+
+.lf-toolbar .button,
+.lf-text-link,
+.lf-public .btn {
+    gap: 7px;
+}
+
+.lf-directory-tools {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+}
+
+.lf-directory-tools .tabs a {
+    padding-block: 8px;
+}
+
+.lf-search {
+    flex: 0 1 290px;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.lf-search input {
+    min-width: 0;
+}
+
+.lf-search > .lf-icon {
+    color: var(--muted);
+}
+
+.lf-layout,
+.lf-board-groups,
+.lf-rail {
+    display: grid;
+    min-width: 0;
+    align-content: start;
+    gap: 14px;
+}
+
+.lf-category {
+    min-width: 0;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    background: var(--surface);
+}
+
+.lf-category > header {
+    padding: 14px var(--lf-space);
+    border-bottom: 1px solid var(--line);
+}
+
+.lf-category h2 {
+    font-size: 1.06rem;
+    letter-spacing: -.02em;
+}
+
+.lf-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-radius: 15px;
+}
+
+.lf-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(82px, .46fr) minmax(0, 1.05fr);
+    gap: 8px clamp(10px, 1.5vw, 18px);
+    align-items: center;
+    padding: 14px var(--lf-space);
+    border-bottom: 1px solid var(--line);
+}
+
+.lf-row:last-child {
+    border-bottom: 0;
+}
+
+.lf-list > :last-child {
+    border-radius: 0 0 14px 14px;
+}
+
+.lf-topic-list > :first-child {
+    border-start-start-radius: 14px;
+    border-start-end-radius: 14px;
+}
+
+.lf-row:focus-within,
+.lf-row:hover {
+    background: color-mix(in srgb, var(--raised) 45%, var(--surface));
+}
+
+.lf-board-main,
+.lf-last-post {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    gap: 9px;
+}
+
+.lf-row-copy {
+    min-width: 0;
+}
+
+.lf-forum-icon {
+    display: grid;
+    place-items: center;
+    width: 39px;
+    height: 39px;
+    flex: none;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: var(--raised);
+    color: var(--muted);
+}
+
+.lf-row-unread .lf-forum-icon {
+    color: var(--accent);
+    background: var(--lf-accent-soft);
+    border-color: transparent;
+}
+
+.lf-row-title {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 7px;
+    font-weight: 750;
+}
+
+.lf-row-copy p,
+.lf-row-counts,
+.lf-last,
+.lf-activity small,
+.lf-muted,
+.lf-author-meta {
+    color: var(--muted);
+    font-size: .82rem;
+}
+
+.lf-row-copy p {
+    margin-top: 3px;
+}
+
+.lf-row-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+.lf-row-counts b {
+    color: var(--text);
+    font-weight: 700;
+}
+
+.lf-last {
+    min-width: 0;
+}
+
+.lf-last-title {
+    font-weight: 650;
+    color: var(--text);
+}
+
+.lf-last small {
+    display: block;
+    font-size: .75rem;
+}
+
+.lf-topic-activity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.lf-topic-activity time {
+    display: block;
+    color: var(--text);
+    font-weight: 650;
+}
+
+.lf-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 6px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--raised);
+    color: var(--muted);
+    font-size: .71rem;
+    font-weight: 650;
+    line-height: 1.3;
+}
+
+.lf-badge.accent {
+    background: var(--lf-accent-soft);
+    color: var(--accent);
+    border-color: transparent;
+}
+
+.lf-avatar {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    flex: none;
+    border-radius: 50%;
+    background: var(--lf-accent-soft);
+    color: var(--accent);
+    font-weight: 750;
+    object-fit: cover;
+}
+
+.lf-avatar.mini {
+    width: 28px;
+    height: 28px;
+    font-size: .76rem;
+}
+
+.lf-side-card .section-heading {
+    margin-bottom: 4px;
+}
+
+.lf-side-card .section-heading h2 {
+    font-size: 1rem;
+}
+
+.lf-activity {
+    display: grid;
+    gap: 3px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.lf-text-link {
+    width: fit-content;
+    min-height: 34px;
+    color: var(--muted);
+    font-weight: 650;
+}
+
+.lf-more {
+    margin-top: 6px;
+}
+
+.lf-notice {
+    padding: 10px var(--lf-space);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--raised);
+}
+
+.lf-notice.info .lf-icon {
+    color: var(--accent);
+}
+
+.lf-notice.error {
+    background: #392128;
+    border-color: #713845;
+}
+
+.lf-pages {
+    justify-content: space-between;
+    color: var(--muted);
+}
+
+.lf-pages:empty {
+    display: none;
+}
+
+.lf-page,
+.lf-post-actions :is(summary, .lf-small-button),
+.lf-public .btn,
+.lf-editor-bar button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 10px;
+    min-height: 38px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--raised);
+    color: var(--text);
+    font-size: .82rem;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.lf-page[aria-current],
+.lf-page:hover,
+.lf-post-actions :is(summary, .lf-small-button):hover,
+.lf-public .btn:hover,
+.lf-editor-bar button:hover {
+    color: var(--accent);
+    border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+}
+
+.lf-post {
+    padding: 0;
+    min-width: 0;
+}
+
+.lf-author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px var(--lf-space);
+    border-bottom: 1px solid var(--line);
+    border-radius: 12px 12px 0 0;
+    background: color-mix(in srgb, var(--raised) 55%, var(--surface));
+}
+
+.lf-author-copy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    min-width: 0;
+    gap: 4px 8px;
+}
+
+.lf-author-name {
+    font-size: .99rem;
+    font-weight: 750;
+}
+
+.lf-author-meta {
+    flex-basis: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px 10px;
+}
+
+.lf-rank {
+    max-width: 96px;
+    max-height: 21px;
+    object-fit: contain;
+}
+
+.lf-post-content {
+    padding: 12px var(--lf-space);
+}
+
+.lf-post-content > header {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--muted);
+    font-size: .81rem;
+}
+
+.lf-post-body {
+    padding: 12px 0 15px;
+    line-height: 1.65;
+}
+
+.lf-post-body blockquote {
+    margin: 5px 0;
+    padding: 9px 12px;
+    border-left: 2px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    background: var(--raised);
+    color: var(--muted);
+}
+
+.lf-post-body blockquote > span {
+    display: block;
+    color: var(--text);
+    font-size: .79rem;
+    font-weight: 650;
+}
+
+.lf-post-body code {
+    padding: .14em .3em;
+    border-radius: 4px;
+    background: var(--raised);
+}
+
+.lf-edited,
+.lf-signature {
+    display: block;
+    color: var(--muted);
+    font-size: .82rem;
+}
+
+.lf-signature {
+    padding-block: 7px;
+    border-top: 1px solid var(--line);
+}
+
+.lf-post-actions {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.lf-post-actions details[open] {
+    flex: 1 0 100%;
+    min-width: 0;
+}
+
+.lf-post-actions details form,
+.lf-mod-tools form,
+.lf-field {
+    display: grid;
+    justify-items: start;
+    width: 100%;
+    gap: 6px;
+}
+
+.lf-post-actions details form,
+.lf-mod-tools > div {
+    margin-top: 8px;
+    padding: 12px;
+    border-radius: 10px;
+    background: var(--bg);
+}
+
+.lf-post-actions label,
+.lf-mod-tools label {
+    width: 100%;
+}
+
+.lf-editor {
+    display: grid;
+    gap: 9px;
+}
+
+.lf-editor-bar,
+.lf-editor-bar > div,
+.lf-editor footer,
+.lf-vote {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.lf-editor-bar,
+.lf-editor footer {
+    justify-content: space-between;
+}
+
+.lf-editor footer {
+    justify-content: flex-end;
+}
+
+.lf-editor-bar button {
+    min-width: 38px;
+}
+
+.lf-vote,
+.lf-mod-tools {
+    padding: var(--lf-space);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: var(--surface);
+}
+
+.lf-vote span {
+    color: var(--muted);
+    font-size: .82rem;
+}
+
+.lf-vote form {
+    margin-inline-start: auto;
+}
+
+.lf-mod-tools > summary {
+    cursor: pointer;
+    font-weight: 650;
+}
+
+.lf-mod-tools > div {
+    display: grid;
+    gap: 8px;
+}
+
+.lf-rep-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.lf-rep-table :is(th, td) {
+    padding: 10px var(--lf-space);
+    border-bottom: 1px solid var(--line);
+}
+
+.lf-rep-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.lf-rep-table th,
+.lf-rep-table .lf-number {
+    color: var(--text);
+    font-weight: 700;
+}
+
+@media (min-width: 1130px) {
+    .lf-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(225px, 25%);
+        align-items: start;
+    }
+}
+
+@media (max-width: 850px) {
+    .lf-row {
+        grid-template-columns: minmax(0, 1.35fr) minmax(72px, .52fr) minmax(0, 1fr);
+    }
+
+    .lf-last-post .mini {
+        display: none;
+    }
+}
+
+@media (max-width: 670px) {
+    .lf-public {
+        gap: 12px;
+    }
+
+    .lf-directory-tools .lf-search {
+        flex: 1 0 100%;
+    }
+
+    .lf-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: start;
+    }
+
+    .lf-row-counts {
+        display: grid;
+        max-width: 15ch;
+    }
+
+    .lf-row .lf-last {
+        grid-column: 1 / -1;
+        margin-inline-start: 48px;
+        padding-top: 5px;
+        border-top: 1px solid var(--line);
+    }
+
+    .lf-last-post .mini {
+        display: grid;
+    }
+
+    .lf-public :is(input, select, textarea) {
+        font-size: 16px;
+    }
+}
+.lf-post-body {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.lf-post-body :is(h2, h3, h4, h5, h6, p, pre, ul, ol, hr, details, blockquote, .lf-bb-table) {
+    margin-block: 8px;
+}
+
+.lf-post-body :is(ul, ol) {
+    padding-inline-start: 1.65em;
+}
+
+.lf-post-body li {
+    white-space: normal;
+}
+
+.lf-post-body hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+}
+
+.lf-post-body pre {
+    overflow-x: auto;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--bg);
+    white-space: pre;
+}
+
+.lf-post-body pre code {
+    padding: 0;
+    background: transparent;
+}
+
+.lf-bb-link {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.lf-bb-image,
+.lf-bb-player {
+    display: block;
+    max-width: 100%;
+    max-height: min(65dvh, 620px);
+    margin-block: 8px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.lf-bb-image {
+    height: auto;
+}
+
+.lf-bb-align-left { text-align: left; }
+.lf-bb-align-center { text-align: center; }
+.lf-bb-align-right { text-align: right; }
+.lf-bb-align-justify { text-align: justify; }
+
+.lf-bb-spoiler,
+.lf-bb-table,
+.lf-bb-guide[open] {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.lf-bb-spoiler {
+    padding: 7px 10px;
+    background: var(--bg);
+}
+
+.lf-bb-spoiler summary,
+.lf-bb-tools summary,
+.lf-bb-more summary {
+    width: fit-content;
+    cursor: pointer;
+    color: var(--text);
+    font-weight: 650;
+}
+
+.lf-bb-table {
+    overflow-x: auto;
+}
+
+.lf-bb-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.lf-bb-table :is(th, td) {
+    min-width: 5rem;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    text-align: start;
+}
+
+.lf-bb-table th {
+    background: var(--raised);
+}
+
+.lf-bb-field {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+    width: 100%;
+}
+
+.lf-bb-label {
+    font-weight: 650;
+}
+
+.lf-bb-field .lf-editor-bar {
+    justify-content: flex-start;
+}
+
+.lf-editor-bar [data-lf-tag="b"] { font-weight: 900; }
+.lf-editor-bar [data-lf-tag="i"] { font-style: italic; }
+.lf-editor-bar [data-lf-tag="u"] { text-decoration: underline; }
+.lf-editor-bar [data-lf-tag="s"] { text-decoration: line-through; }
+
+.lf-bb-more {
+    position: relative;
+}
+
+.lf-bb-more summary {
+    padding: 7px 10px;
+}
+
+.lf-bb-more[open] {
+    flex-basis: 100%;
+}
+
+.lf-bb-more > div,
+.lf-bb-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+}
+
+.lf-bb-guide[open] {
+    flex-basis: 100%;
+    padding: 8px 10px;
+}
+
+.lf-bb-guide dl {
+    margin: 8px 0 0;
+    font-size: .84rem;
+}
+
+.lf-bb-guide dd {
+    margin: 0 0 8px;
+    color: var(--muted);
+}
+
+.lf-bb-guide code {
+    display: inline-block;
+    margin-inline-end: 6px;
+    color: var(--text);
+}
+
+.lf-bb-preview {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.lf-bb-preview .lf-post-body {
+    padding: 0;
+}

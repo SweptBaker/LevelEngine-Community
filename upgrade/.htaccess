@@ -1,0 +1,5 @@
+Options -Indexes
+RewriteEngine Off
+<FilesMatch "\.(sql|json|md|log|zip)$">
+  Require all denied
+</FilesMatch>

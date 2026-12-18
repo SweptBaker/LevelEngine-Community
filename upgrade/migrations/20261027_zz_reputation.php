@@ -1,0 +1,8 @@
+<?php
+declare(strict_types=1);
+return static function(PDO $pdo):void {
+ $pdo->exec("CREATE TABLE IF NOT EXISTS lf_rep_events(id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,user_id INT UNSIGNED NOT NULL,giver_id INT UNSIGNED NULL,topic_id INT UNSIGNED NULL,post_id INT UNSIGNED NULL,kind VARCHAR(30) NOT NULL,points INT NOT NULL,reason VARCHAR(500) NOT NULL,event_key VARCHAR(190) NOT NULL UNIQUE,content_hash CHAR(64) NULL,active TINYINT NOT NULL DEFAULT 1,revoked_by INT UNSIGNED NULL,created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE CASCADE,FOREIGN KEY(giver_id) REFERENCES users(id) ON DELETE SET NULL,FOREIGN KEY(topic_id) REFERENCES lf_topics(id),INDEX(user_id,active,kind,created_at),INDEX(content_hash),INDEX(topic_id)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+ $pdo->exec("CREATE TABLE IF NOT EXISTS lf_activity_days(user_id INT UNSIGNED NOT NULL,day DATE NOT NULL,PRIMARY KEY(user_id,day),FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+ $s=$pdo->prepare('INSERT IGNORE INTO settings(setting_key,setting_value) VALUES(?,?)');foreach(['rep_topic'=>'3','rep_topic_cap'=>'15','rep_reply'=>'1','rep_reply_cap'=>'8','rep_vote'=>'2','rep_vote_cap'=>'20','rep_profile'=>'15','rep_daily'=>'2','rep_streak'=>'10'] as $k=>$v)$s->execute([$k,$v]);
+ $pdo->prepare("INSERT IGNORE INTO roles(name,color,badge,can_access_admin,is_system,permissions) VALUES('Dogustator','#e2b96c','✦',0,0,'{}')")->execute();$pdo->prepare("UPDATE roles SET forum_rank_image='/assets/ranks/dogustator.svg' WHERE name='Dogustator' AND (forum_rank_image IS NULL OR forum_rank_image='')")->execute();
+};

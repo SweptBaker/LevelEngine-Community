@@ -1,0 +1,128 @@
+.player-card {
+    --player-surface: var(--surface, #181720);
+    overflow: hidden;
+    padding: 0;
+    margin-bottom: 14px;
+    background: var(--player-surface);
+}
+.player-card .player-cover {
+    position: relative;
+    height: clamp(160px, 26vw, 300px);
+    background:
+        repeating-linear-gradient(125deg, transparent 0 38px, #fff1 39px, transparent 40px 82px),
+        radial-gradient(ellipse at 82% 0%, #8b4627 0%, transparent 58%),
+        linear-gradient(115deg,#292639 3%,#373047 55%,#2e2029 100%);
+}
+.player-card .player-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, #14131caa 0%, transparent 48%);
+    pointer-events: none;
+}
+.player-card .player-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.player-card-inner { padding: 0 clamp(14px, 3vw, 32px); }
+.player-card .player-identity {
+    margin: 0;
+    padding: 0 0 18px;
+    gap: clamp(10px, 2vw, 20px);
+    flex-wrap: wrap;
+}
+.player-card .player-identity .avatar {
+    align-self: flex-start;
+    margin-top: -46px;
+    width: clamp(76px, 11vw, 120px);
+    height: clamp(76px, 11vw, 120px);
+    flex: 0 0 auto;
+    border: 5px solid var(--player-surface);
+    box-shadow: 0 7px 18px #0005;
+    font-size: clamp(24px, 4vw, 46px);
+}
+.player-name { flex: 1 1 160px; min-width: 0; padding-top: 12px; }
+.player-name h1 { margin: 0; line-height: 1.12; font-size: clamp(1.45rem, 4vw, 2.65rem); letter-spacing: -.035em; overflow-wrap: anywhere; }
+.player-meta { margin-top: .35rem; display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px; color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
+.player-meta .player-online { margin: 0; display: inline-flex; align-items: center; gap: .38rem; color: #a5e9c5; font-size: .77rem; }
+.player-online i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.player-card .lf-rank { display: block; max-width: min(120px, 100%); max-height: 32px; object-fit: contain; margin-top: 8px; }
+.player-role { padding: .32rem .6rem; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); font-size: .8rem; }
+.player-games { margin: 0 0 14px; padding: .6rem .8rem; border: 1px solid var(--line); border-inline-start: 3px solid var(--accent); border-radius: 8px; background: var(--raised); }
+.player-games div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .55rem; }
+.player-games dt { color: var(--muted); }
+.player-games dd { margin: 0; min-width: 0; font-weight: 600; overflow-wrap: anywhere; }
+.player-card .player-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(94px, 1fr)); gap: 0; padding: 14px 0; border-top: 1px solid var(--line); }
+.player-card .player-metrics div { min-width: 0; border: 0; border-radius: 0; border-inline-end: 1px solid var(--line); background: transparent; padding: .12rem .65rem; text-align: center; overflow-wrap: anywhere; }
+.player-card .player-metrics div:last-child { border-inline-end: 0; }
+.player-card .player-metrics strong { font-size: clamp(.96rem, 2.1vw, 1.28rem); line-height: 1.25; }
+.player-card .player-metrics span { font-size: clamp(.65rem, 1.4vw, .8rem); }
+
+.account-tabs,.card-nav,.card-section-links,.card-social-actions,.card-account-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.account-tabs,.card-nav,.card-columns { margin-bottom: 14px; }
+.account-tabs { gap: 4px; padding: 5px; }
+.account-tabs a { padding: .65rem .86rem; border-radius: 8px; color: var(--muted); font-weight: 720; }
+.account-tabs a[aria-current] { color: var(--accent); background: var(--raised); }
+.card-nav { justify-content: space-between; gap: 8px 16px; padding: 9px 13px; }
+.card-section-links,.card-social-actions { gap: 7px 12px; }
+.card-section-links a { color: var(--text); padding: .42rem .35rem; font-weight: 640; }
+.card-section-links a:hover,.account-tabs a:hover,.card-settings-nav a:hover { color: var(--accent); }
+.card-nav form,.settings-heading form { margin: 0; }
+.card-columns { display: grid; grid-template-columns: minmax(220px,1fr) minmax(0,1.8fr); gap: 16px; align-items: start; }
+.card-columns:has(.card-details:only-child) { grid-template-columns: minmax(0,1fr); }
+.card-timeline,.card-details,.card-feed { display: grid; gap: 14px; min-width: 0; }
+.card-feed-title { margin: 0; }
+.card-feed .feed-post footer { flex-wrap: wrap; }
+.card-details .section-heading h2,.card-timeline .section-heading h2 { font-size: 1.06rem; }
+.card-about .body-text,.card-about dd { overflow-wrap: anywhere; }
+.card-about dl { display: grid; gap: 8px; margin: .8rem 0 0; }
+.card-about dl div { display: grid; gap: 2px; }
+.card-about dt,.card-signature small { color: var(--muted); font-size: .85rem; }
+.card-about dd { margin: 0; }
+.card-signature { margin-top: .8rem; padding-top: .8rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.player-photo-grid a { position: relative; }
+.face-tag { position: absolute; bottom: 4px; left: 4px; padding: 2px 5px; border-radius: 4px; background: #17191ee8; color: #fff; font-size: .68rem; line-height: 1.2; }
+
+.settings-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: clamp(13px, 3vw, 25px); margin-bottom: 14px; }
+.settings-identity { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.settings-identity h1 { margin: 0; font-size: clamp(1.3rem, 3.5vw, 2.15rem); line-height: 1.2; overflow-wrap: anywhere; }
+.settings-identity p { margin: 0; color: var(--muted); overflow-wrap: anywhere; }
+.settings-identity .avatar { flex: 0 0 auto; }
+.settings-layout { display: grid; grid-template-columns: minmax(145px,190px) minmax(0,1fr); gap: 15px; align-items: start; }
+.settings-layout form { min-width: 0; }
+.card-settings-nav { display: grid; position: sticky; top: 90px; padding: 8px; gap: 3px; }
+.card-settings-nav a { display: block; padding: .58rem .66rem; color: var(--text); border-radius: 7px; font-weight: 630; }
+.card-settings-nav a:hover { background: var(--raised); }
+.card-settings fieldset { display: grid; gap: 13px; min-width: 0; border: 1px solid var(--line); border-radius: 11px; padding: clamp(12px,2vw,19px); margin: 0; background: var(--surface); }
+.card-settings legend { padding: 0 .5rem; color: var(--text); font-weight: 700; }
+.card-settings .editor-toolbar { flex-wrap: wrap; }
+.card-account-line { gap: 10px 16px; justify-content: space-between; }
+.card-account-line p { margin: .15rem 0; overflow-wrap: anywhere; }
+.card-settings-save { display: flex; justify-content: flex-end; padding: 10px 0; }
+.card-feed,.card-settings,.card-settings fieldset,#zdjecia,#aktywnosc-forum,#edycja { scroll-margin-top: 95px; }
+
+@media (max-width: 780px) {
+    .card-columns,.settings-layout { grid-template-columns: minmax(0,1fr); }
+    .card-timeline { grid-row: 1; }
+    .card-settings-nav { position: static; display: flex; flex-wrap: wrap; }
+}
+@media (max-width: 480px) {
+    .player-card .player-cover { height: 158px; }
+    .player-card .player-identity .avatar { margin-top: -32px; }
+    .player-card .player-identity { padding-bottom: 13px; }
+    .player-card .player-metrics { grid-template-columns: repeat(auto-fit, minmax(68px, 1fr)); }
+    .player-card .player-metrics div { padding-inline: 4px; }
+    .settings-heading form { margin-left: auto; }
+}
+
+.player-card .player-face-edit { position: relative; flex: 0 0 auto; align-self: flex-start; margin-top: -46px; border-radius: 50%; }
+.player-card .player-face-edit .avatar { margin-top: 0; }
+.player-face-edit span:last-child:not(.avatar) { position: absolute; bottom: 1px; right: 1px; display: grid; place-items: center; width: 33px; height: 33px; border-radius: 50%; background: var(--raised); border: 2px solid var(--surface); color: var(--text); font-weight: 800; }
+.player-face-edit:hover span:last-child { color: var(--accent); }
+.levelface-dialog { width: min(480px,calc(100% - 24px)); max-height: calc(100dvh - 24px); overflow: auto; color: var(--text); padding: 17px; }
+.levelface-dialog::backdrop { background: #080710b8; }
+.levelface-dialog .section-heading form { margin: 0; }
+.levelface-dialog .section-heading h2 { font-size: 1.15rem; }
+.levelface-save { display: flex; justify-content: flex-end; }
+@media (max-width:480px) { .player-card .player-face-edit { margin-top: -32px; } }

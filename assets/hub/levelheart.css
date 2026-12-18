@@ -1,0 +1,43 @@
+.lh-page,.lh-case,.lh-admin,#levelheart{min-width:0;overflow-wrap:anywhere;scroll-margin-top:96px}
+.lh-page{display:grid;gap:16px}
+.lh-page>.panel,.lh-case.panel{margin:0;padding:clamp(14px,3vw,24px)}
+.lh-page h2,.lh-case h2,.lh-page h3{margin:0;line-height:1.24}
+.lh-page p,.lh-case p{line-height:1.55;color:#c0c2d0;font-size:14px;margin:9px 0 15px}
+.lh-page .lh-intro{display:grid;grid-template-columns:1fr minmax(72px,23%);align-items:center;gap:12px;background:radial-gradient(ellipse at 98% 20%,#482b64,transparent 58%),linear-gradient(125deg,#302123,#1d1b29);border:1px solid #674044}
+.lh-intro small,.lh-action small{color:#ffb36b;font-size:12px;font-weight:700}
+.lh-intro small{letter-spacing:.15em}
+.lh-intro h2{margin:8px 0;font-size:clamp(20px,3vw,29px);max-width:22ch}
+.lh-mascot svg{width:100%;height:auto;filter:drop-shadow(0 6px 0 #190e305c)}
+.lh-action{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;padding:18px 0 0;margin-top:16px;border-top:1px solid #ffffff1a}
+.lh-action h3{font-size:18px;margin-top:4px}
+.lh-icon,.lh-mini,.lh-strip>span{display:inline-grid;place-items:center;vertical-align:middle;flex-shrink:0}
+.lh-icon{width:62px;height:62px;border-radius:17px;background:linear-gradient(155deg,#403057,#251c36);box-shadow:inset 0 0 0 1px #b58bfa42,inset 0 -4px 0 #1008244d}
+.lh-icon svg{width:42px;height:42px}
+.lh-strip,.byline .lh-strip,.lf-author .lh-strip,.player-name .lh-strip{display:inline-flex;align-items:center;gap:4px;width:max-content;max-width:100%;margin:2px 0;vertical-align:middle;text-decoration:none}
+.byline .lh-strip{margin-left:6px}
+.lh-strip>span{width:23px;height:23px;background:#231f33;border:1px solid #b78bf94d;border-radius:6px}
+.lh-strip>span>svg,.lf-author .lh-strip>span>svg{width:17px;height:17px;display:block}
+.player-name .lh-strip>span{width:31px;height:31px;border-radius:9px}
+.player-name .lh-strip>span>svg,.lh-mini svg{width:24px;height:24px}
+.lh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr));gap:10px}
+.lh-page .lh-grid{grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr))}
+.lh-tile,.lh-case details.lh-tile{background:#14131e;border:1px solid #393346;border-radius:14px;padding:13px 8px;text-align:center;min-width:0}
+.lh-tile strong,.lh-tile small{display:block;line-height:1.4}
+.lh-tile strong{font-size:14px;margin:9px 0 4px;color:#faf6ff}
+.lh-tile small{color:#c6bed7;font-size:12px}
+.lh-tile.lh-won,.lh-tile[open],.lh-tile:hover{border-color:#e48a43;background:#231e26}
+.lh-tile.lh-won small{color:#ffba7d}
+.lh-tile progress{width:85%;height:7px;accent-color:#ff923e}
+.lh-case .lh-tile summary{display:block;cursor:pointer;list-style:none;padding:0}
+.lh-tile p{margin-bottom:0;font-size:13px}
+.lh-edit summary,.lh-editor summary{cursor:pointer;font-weight:600;padding:12px 0}
+.lh-edit summary{color:#ffb062}
+.lh-edit .lh-check,.lh-options label{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer}
+.lh-edit .lh-check input,.lh-options input{width:17px;height:17px;flex-shrink:0;accent-color:#fc893d}
+.lh-options{display:flex;flex-wrap:wrap;gap:6px}
+.lh-options label{border:1px solid #8885;border-radius:8px;padding:5px}
+.lh-options label:has(input:checked){border-color:#ff963e}
+.lh-admin .lh-editor{border-top:1px solid #8884;margin:0;padding:4px}
+.lh-editor>summary .lh-mini{margin:0 6px}
+.lh-admin fieldset{min-width:0}
+@media(max-width:550px){.lh-page .lh-intro{display:block}.lh-intro .lh-mascot{display:none}.lh-page .lh-grid{grid-template-columns:1fr 1fr}.lh-action{gap:10px}.lh-icon{width:48px;height:48px}.lh-icon svg{width:34px;height:34px}.lh-action .button{white-space:normal}}

@@ -1,0 +1,103 @@
+.hub-logout { flex: 0 0 auto; margin: 0; }
+.hub-logout .button,.hub-logout .btn { white-space: nowrap; }
+.hub-legacy .nav-actions .hub-logout { display: inline-flex; }
+.feed-interactions { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding-top: 11px; margin-top: 12px; border-top: 1px solid var(--line); }
+.feed-interactions form,.feed-secondary-actions form { margin: 0; }
+.feed-action { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 37px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--raised); color: var(--text); font: inherit; text-decoration: none; font-weight: 620; }
+.feed-action[aria-pressed=true],.feed-action:hover,.feed-action[aria-expanded=true] { color: var(--accent); border-color: var(--accent); }
+.feed-action:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.feed-action-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.feed-secondary-actions,.feed-comment-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.feed-secondary-actions { margin-inline-start: auto; }
+.feed-comment-actions { margin-top: 7px; font-size: .84rem; }
+.feed-post .inline-comments { margin-top: 12px; scroll-margin-top: 95px; }
+.feed-post .inline-comments > summary { display: none; }
+.feed-post .inline-comments:not([open]) { display: none; }
+.feed-post .inline-thread { margin-block: 10px; }
+.feed-post .inline-compose { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.inline-compose textarea { width: 100%; min-width: 0; min-height: 80px; }
+.feed-quote { margin: .45rem 0; padding: .55rem .75rem; border-inline-start: 3px solid var(--accent); border-radius: 6px; background: var(--raised); overflow-wrap: anywhere; }
+.feed-quote p { white-space: pre-wrap; margin: .22rem 0 0; }
+.feed-quote a { color: var(--text); font-weight: 680; }
+.feed-quote-draft { width: 100%; }
+@media (max-width:480px) {
+    .hub-with-bottom-nav .top-inner { flex-wrap: wrap; gap: 6px; }
+    .hub-with-bottom-nav .top-actions { margin-inline-start: auto; }
+    .feed-action { padding-inline: 8px; font-size: .83rem; }
+    .feed-secondary-actions { width: 100%; justify-content: flex-end; }
+}
+.feed-link {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    overflow-wrap: anywhere;
+}
+
+.feed-topic-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-block: 8px;
+    padding: 10px 12px;
+    min-width: 0;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: var(--raised);
+    color: var(--text);
+}
+
+.feed-topic-card:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+.feed-topic-card small,
+.feed-topic-card strong {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.feed-topic-card small {
+    color: var(--muted);
+}
+
+.feed-topic-open {
+    flex: none;
+    color: var(--accent);
+}
+
+.feed-topic-draft .feed-topic-card {
+    margin: 0 0 4px;
+}
+
+.lf-toolbar .lf-topic-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.feed-delete summary {
+    cursor: pointer;
+}
+
+.feed-delete summary:hover,
+.feed-delete .button:hover {
+    color: #ffaaa8;
+}
+
+.feed-delete[open] {
+    flex: 1 0 100%;
+}
+
+.feed-delete form {
+    margin-top: 6px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--raised);
+}
+
+.feed-delete form p {
+    margin: 0;
+}

@@ -1,0 +1,11 @@
+.hub-brand-mark { display:inline-block; width:34px; height:34px; flex:0 0 34px; object-fit:contain; vertical-align:middle; }
+.hub-brand-name { color:inherit; letter-spacing:-.035em; font-weight:750; white-space:nowrap; }
+.hub-brand-name b { color:var(--accent,#fb842d); font-weight:750; }
+.hub-legacy .nav .brand { display:inline-flex; align-items:center; gap:9px; }
+.hub-legacy .auth .hub-push-welcome { max-width:540px; }
+@media(max-width:520px){.hub-brand-mark{width:28px;height:28px;flex-basis:28px;}}
+@media (max-width:360px){.hub-with-bottom-nav .bottom a{font-size:8px}.hub-with-bottom-nav .bottom a span:nth-child(2){max-width:100%;overflow-wrap:anywhere}}
+
+.hub-brand-name{overflow:hidden;text-overflow:ellipsis;max-width:min(40vw,40ch);display:block}
+.hub-custom-link{display:block;color:inherit;padding:8px 10px;overflow-wrap:anywhere}
+.hub-custom-link:hover{color:var(--accent)}

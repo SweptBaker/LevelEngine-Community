@@ -1,0 +1,6 @@
+.lgb-user-combobox { position: relative; min-width: 0; display: grid; gap: .35rem; }
+.lgb-user-combobox > .input { width: 100%; }
+.lgb-user-options { position: absolute; z-index: 20; inset: calc(100% + .25rem) 0 auto; margin: 0; padding: .2rem; list-style: none; max-height: 15rem; overflow: auto; color: #f7f5fa; background: #211b2b; border: 1px solid #795597; border-radius: .5rem; box-shadow: 0 .4rem 1rem #0008; }
+.lgb-user-options[hidden] { display: none; }
+.lgb-user-options > li { padding: .55rem .65rem; cursor: pointer; overflow-wrap: anywhere; }
+.lgb-user-options > li[aria-selected="true"], .lgb-user-options > li:hover { color: #fff; background: #503367; border-radius: .3rem; }

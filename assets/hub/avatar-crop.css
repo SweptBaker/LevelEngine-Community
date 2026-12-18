@@ -1,0 +1,19 @@
+.avatar-crop, .avatar-crop-status {margin: 10px 0 0}
+.avatar-crop[hidden], .avatar-crop-status[hidden] {display: none}
+.avatar-crop p {margin: 0 0 8px; color: var(--muted); font-size: 13px}
+.avatar-crop canvas {
+    display: block;
+    width: min(100%, 180px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: #111118;
+    cursor: grab;
+    touch-action: none;
+}
+.avatar-crop canvas:active {cursor: grabbing}
+.avatar-crop-sliders {display: grid; margin: 10px 0; gap: 4px; max-width: 360px}
+.avatar-crop-sliders label {display: grid; grid-template-columns: 100px minmax(0, 1fr); align-items: center; gap: 8px}
+.avatar-crop-sliders input[type=range] {width: 100%; margin: 0; padding: 0; accent-color: var(--accent)}
+.avatar-crop-reset {background: none; color: var(--accent); border: 0; padding: 5px 12px 5px 0; cursor: pointer; font: inherit; text-decoration: underline}
+.avatar-crop-status {font-size: 13px; color: #ffcaab}

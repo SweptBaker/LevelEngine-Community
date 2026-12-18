@@ -1,0 +1,4 @@
+.feed-author-rank{display:flex;align-items:center;margin-top:3px;min-width:0}
+.feed-author-rank>img{display:block;width:auto;height:auto;max-width:min(100%,96px);max-height:24px;object-fit:contain;object-position:left center;color:inherit;font:inherit;font-size:.8125rem}
+.feed-author-rank-text{display:inline-block;max-width:100%;padding:.08rem .36rem;border:1px solid currentColor;border-radius:.3rem;color:var(--muted,#d1c6df);font-size:.72rem;font-weight:650;overflow-wrap:anywhere}
+@media(max-width:520px){.feed-author-rank>img{max-width:min(100%,84px);max-height:21px}}

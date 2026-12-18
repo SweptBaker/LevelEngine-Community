@@ -1,0 +1,77 @@
+.lf-index-new {display:grid;gap:clamp(14px,2.4vw,24px);min-width:0}
+.lf-index-hero {
+    position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    min-height:clamp(136px,22vw,222px);padding:clamp(18px,4vw,42px);
+    border:1px solid #6c4a78;border-inline-start:4px solid #ff9a55;border-radius:16px;
+    background:
+        repeating-linear-gradient(124deg,transparent 0 36px,#f9c5e40e 36px 37px,transparent 37px 70px),
+        radial-gradient(ellipse at 86% 20%,#754272 0,transparent 62%),
+        linear-gradient(110deg,#26162f,#32203c 62%,#462433);
+    color:#fff5ee;
+}
+.lf-index-hero-copy {min-width:0;max-width:min(100%,48rem)}
+.lf-index-hero .lf-index-kicker {
+    display:flex;align-items:center;gap:.45rem;margin:0 0 .45rem;
+    color:#ffbf91;font-size:.73rem;font-weight:800;letter-spacing:.11em;
+}
+.lf-index-hero .lf-index-kicker .lf-icon {width:15px;height:15px}
+.lf-index-hero h1 {margin:0;color:#fff4ea;line-height:1.04;font-size:clamp(1.95rem,6.6vw,3.55rem)}
+.lf-index-hero p {color:#ebd6ec;max-width:62ch;margin:.5rem 0 0}
+.lf-index-hero-symbol {
+    display:grid;place-items:center;flex:none;width:clamp(72px,13vw,132px);aspect-ratio:1;
+    color:#ffc89e;border:1px solid #be839a;border-radius:24%;
+    background:#382241;transform:rotate(-8deg);
+}
+.lf-index-hero-symbol .lf-icon {width:65%;height:65%;stroke-width:1.15}
+.lf-index-new .lf-directory-tools {padding:0 0 .65rem}
+.lf-index-new :is(a,button,input):focus-visible {outline:2px solid #ffc08f;outline-offset:3px}
+.lf-index-shortcuts {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:10px;min-width:0}
+.lf-index-shortcut,.lf-index-group {
+    --lf-kind-color:#e4c4fa;
+    --lf-kind-border:#744f83;
+}
+:is(.lf-index-shortcut,.lf-index-group).lf-index-guides {--lf-kind-color:#ffc399;--lf-kind-border:#885947}
+:is(.lf-index-shortcut,.lf-index-group).lf-index-discuss {--lf-kind-color:#e4beff;--lf-kind-border:#815997}
+:is(.lf-index-shortcut,.lf-index-group).lf-index-offtopic {--lf-kind-color:#f5b5e0;--lf-kind-border:#7b516f}
+:is(.lf-index-shortcut,.lf-index-group).lf-index-archive {--lf-kind-color:#cdd0e9;--lf-kind-border:#625b7a}
+.lf-index-shortcut {
+    display:flex;align-items:flex-start;gap:.6rem;min-width:0;padding:clamp(9px,1.35vw,15px);
+    border:1px solid var(--lf-kind-border);border-radius:11px;background:linear-gradient(130deg,#2c223a,#241b2f);
+    color:#fff4f7;overflow-wrap:anywhere;
+}
+.lf-index-shortcut:hover {border-color:var(--lf-kind-color);background:#342441;color:#fff}
+.lf-index-icon {
+    display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:9px;
+    border:1px solid var(--lf-kind-border,#76527b);color:var(--lf-kind-color,#ffbe94);background:#201628;
+}
+.lf-index-shortcut-copy {display:grid;gap:.2rem;min-width:0}
+.lf-index-shortcut-copy strong {font-weight:780;font-size:clamp(.95rem,1.6vw,1.13rem);line-height:1.18}
+.lf-index-shortcut-copy small {color:#d9c5de;line-height:1.35;font-size:.78rem}
+.lf-index-shortcut-arrow {color:var(--lf-kind-color);margin-inline-start:auto}
+.lf-index-layout {align-items:start}
+.lf-index-list-heading {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;margin-bottom:.1rem}
+.lf-index-list-heading h2 {margin:0 0 .15rem;font-size:1.25rem}
+.lf-index-list-heading p {margin:0;color:var(--muted);font-size:.87rem}
+.lf-index-list-heading .lf-mark-read {margin:0}
+.lf-index-list-heading button {min-height:44px}
+.lf-index-group {scroll-margin-top:90px;border-color:var(--lf-kind-border)}
+.lf-index-group:target {outline:2px solid var(--lf-kind-color);outline-offset:3px}
+.lf-index-group > header {
+    display:flex;align-items:center;gap:.68rem;border-radius:14px 14px 0 0;
+    background:linear-gradient(120deg,#30223b,#251d31);
+}
+.lf-index-group header h3 {margin:0;color:#fff1f8;font-size:1.12rem;line-height:1.2}
+.lf-index-group header p {margin:.2rem 0 0;color:#e3cce4;font-size:.81rem}
+.lf-index-recent .section-heading {justify-content:flex-start;gap:.55rem}
+.lf-index-recent h2 {margin:0}
+.lf-index-no-discussions {margin:.6rem 0;color:var(--muted);font-size:.88rem}
+@media (max-width:850px) {.lf-index-shortcut-arrow {display:none}}
+@media (max-width:640px) {
+    .lf-index-hero-symbol {display:none}
+    .lf-index-shortcuts {grid-template-columns:minmax(0,1fr);gap:7px}
+    .lf-index-shortcut {align-items:center}
+    .lf-index-shortcut-arrow {display:block}
+    .lf-index-shortcut-copy strong {font-size:1.02rem}
+}
+.lf-index-new .lf-search button{flex:none;white-space:nowrap;overflow-wrap:normal;word-break:normal;min-inline-size:max-content}
+.lf-index-new .lf-search input{min-inline-size:0}

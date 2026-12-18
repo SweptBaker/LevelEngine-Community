@@ -1,0 +1,11 @@
+.lgb-panel .lgb-grid{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.65rem}
+.lgb-card{display:flex;align-items:flex-start;gap:.65rem;min-width:0;padding:.65rem;background:#201827;border:1px solid #554261;border-radius:.9rem;color:#fcf1ff}
+.lgb-card>div{min-width:0;overflow-wrap:anywhere}.lgb-card img,.lgb-edit img{flex:none;object-fit:contain;image-rendering:pixelated}
+.lgb-card h3,.lgb-card p{margin:.17rem 0}.lgb-card p{line-height:1.4}.lgb-card small,.lgb-card time{color:#e0c3fa;font-size:.79rem}
+.lgb-card.lgb-featured{border-color:#e4a165;background:#2c1e39}.lgb-featured small{color:#ffbd94}
+.lgb-visibility{display:grid;gap:.65rem}.lgb-visibility button{justify-self:start}
+.lgb-edit{padding:.45rem 0;border-top:1px solid #554261}.lgb-edit summary{cursor:pointer}.lgb-edit img{vertical-align:middle}
+@media(max-width:480px){.lgb-card img{width:46px;height:46px}}
+.lgb-name-pin{display:inline-block;width:22px;height:22px;vertical-align:middle;object-fit:contain;image-rendering:pixelated;margin-inline-start:.35rem}
+.byline .lgb-name-pin{vertical-align:middle;margin-inline-end:.28rem}
+.lf-author-name .lgb-name-pin{vertical-align:-.27rem}

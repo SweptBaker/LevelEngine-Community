@@ -1,0 +1,13 @@
+{
+  "engine": "LevelEngineCMS",
+  "name": "LevelEngine CMS Community 1.6.12",
+  "version": "1.6.12",
+  "public_version": "1.6.12",
+  "release": "community",
+  "release_build": 2026121812,
+  "edition": "public-community",
+  "site_profile": "network",
+  "min_php": "8.1.0",
+  "package_type": "full",
+  "publisher": "LevelStudio"
+}

@@ -1,0 +1,20 @@
+/* Four fixed mobile destinations; social links live in the hamburger menu. */
+.hub-mobile-menu { color:var(--text); background:var(--surface); border:1px solid var(--line); }
+.hub-mobile-menu::backdrop { background:#080910b8; }
+.hub-mobile-menu-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:12px; }
+.hub-mobile-menu-heading h2 { font-size:20px; }
+.hub-mobile-menu-close { display:grid; place-items:center; width:44px; height:44px; border:1px solid var(--line); border-radius:10px; background:var(--raised); color:var(--text); font-size:28px; line-height:1; }
+.hub-mobile-menu nav { display:grid; gap:4px; }
+.hub-mobile-menu nav a { display:flex; align-items:center; gap:12px; min-height:48px; padding:10px 12px; border-radius:9px; color:var(--text); font-weight:600; }
+.hub-mobile-menu nav a:hover,.hub-mobile-menu nav a[aria-current] { background:var(--raised); color:var(--accent); }
+.hub-mobile-menu nav .unread { margin-left:auto; }
+.hub-mobile-menu-open { overflow:hidden; }
+@media (max-width:670px) {
+    .hub-with-bottom-nav .bottom { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; overflow:visible; }
+    .hub-with-bottom-nav .bottom a,.hub-with-bottom-nav .hub-mobile-menu-toggle { min-width:0; min-height:48px; }
+    .hub-with-bottom-nav .hub-mobile-menu-toggle { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:3px 1px; border:0; border-radius:9px; background:transparent; color:var(--muted); font-size:9px; font-weight:600; line-height:1.5; }
+    .hub-with-bottom-nav .hub-mobile-menu-toggle:hover,.hub-with-bottom-nav .hub-mobile-menu-toggle[aria-expanded=true] { background:var(--raised); color:var(--accent); }
+    .hub-with-bottom-nav .bottom a:focus-visible,.hub-with-bottom-nav .hub-mobile-menu-toggle:focus-visible { outline:2px solid var(--accent); outline-offset:-3px; }
+    .hub-mobile-menu { width:calc(100% - 24px); max-width:440px; max-height:calc(100dvh - 100px - env(safe-area-inset-bottom)); margin:auto auto calc(72px + env(safe-area-inset-bottom)); padding:16px; border-radius:16px; overflow:auto; overscroll-behavior:contain; }
+}
+@media (min-width:671px) { .hub-mobile-menu { display:none; } }

@@ -1,0 +1,35 @@
+.crew-timing {
+    grid-column:1/-1;
+    min-inline-size:0;
+    margin:0;
+    padding:.75rem;
+    border:1px solid #513862;
+    border-radius:10px;
+    background:#231b30;
+}
+.crew-timing legend {padding:0 .35rem;color:#ffe0cb;font-weight:700}
+.crew-time-options,.crew-tags,.crew-start {display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+.crew-time-options label {
+    display:inline-flex;align-items:center;gap:.45rem;min-height:44px;
+    padding:.5rem .7rem;border:1px solid #624b76;border-radius:8px;
+    background:#2b2038;color:#f1ddf5;cursor:pointer;
+}
+.crew-time-options label:has(input:checked) {border-color:#e4a77b;background:#463042;color:#ffe6d2}
+.crew-time-options input[type="radio"] {width:auto;min-width:0;margin:0;accent-color:#ffae77}
+.crew-time-options input:focus-visible,.crew-date input:focus-visible {outline:2px solid #ffb987;outline-offset:3px}
+.crew-date {display:grid;gap:.35rem;justify-items:start;min-width:0;margin-top:.7rem}
+.crew-date[hidden] {display:none}
+.crew-date input {
+    box-sizing:border-box;width:min(100%,25rem);max-width:100%;min-width:0;min-height:44px;
+    padding:.5rem;border:1px solid #9a6caf;border-radius:8px;
+    background:#191424;color:#fff4ec;color-scheme:dark;font-size:1rem;
+}
+.crew-date #crew-time-help,.crew-privacy-note {margin:0}
+.crew-privacy-note {grid-column:1/-1}
+.crew-create [type="submit"],.crew-create .button {justify-self:start}
+.crew-card .crew-card-head {gap:.55rem .8rem}
+.crew-start {row-gap:0;color:var(--muted);font-size:.82rem}
+.crew-start-state {color:#ffd4b7}
+.crew-start-state::after {content:"·";display:inline-block;margin-left:.4rem;color:var(--muted)}
+.crew-card time {color:#f2e5f7;font-variant-numeric:tabular-nums}
+.crew-tag.crew-tag-technical {color:#e8d8ee;background:#30253c;border:1px solid #674c72}

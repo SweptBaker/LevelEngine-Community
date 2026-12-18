@@ -1,0 +1,21 @@
+.feed-composer { padding: 0; margin: 0 0 16px; }
+.feed-composer summary { display: flex; align-items: center; gap: 12px; padding: 13px 15px; cursor: pointer; list-style: none; }
+.feed-composer summary::-webkit-details-marker { display: none; }
+.feed-composer summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; border-radius: 12px; }
+.feed-composer .avatar { flex: 0 0 auto; }
+.feed-composer-prompt { flex: 1; min-width: 0; color: var(--muted); background: var(--raised); padding: .65rem .8rem; border-radius: 9px; }
+.feed-composer-toggle { display: block; width: 9px; height: 9px; margin-inline: 5px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); }
+.feed-composer[open] .feed-composer-toggle { transform: rotate(225deg); }
+.feed-composer-form { padding: 0 15px 15px; }
+.feed-composer textarea { width: 100%; min-height: 126px; resize: vertical; }
+.feed-composer-tools { display: grid; grid-template-columns: minmax(160px,1fr) minmax(180px,1.5fr); gap: 12px; }
+.feed-composer-tools label { min-width: 0; }
+.feed-composer-tools input,.feed-composer-tools select { max-width: 100%; }
+.feed-composer-tools input::file-selector-button { padding: .4rem .65rem; border: 1px solid var(--line); border-radius: 7px; background: var(--raised); color: var(--text); margin-inline-end: .45rem; }
+.feed-composer-footer { display: flex; gap: 10px; align-items: center; justify-content: flex-end; border-top: 1px solid var(--line); padding-top: 12px; }
+.feed-composer-footer output { margin-inline-end: auto; font-variant-numeric: tabular-nums; }
+.feed-composer-preview { position: relative; overflow: hidden; border-radius: 9px; background: var(--raised); }
+.feed-composer-preview[hidden] { display: none; }
+.feed-composer-preview img { display: block; width: 100%; max-height: 280px; object-fit: contain; }
+.feed-composer-preview button { position: absolute; right: 8px; top: 8px; background: var(--surface); }
+@media (max-width: 530px) { .feed-composer-tools { grid-template-columns: minmax(0,1fr); } }

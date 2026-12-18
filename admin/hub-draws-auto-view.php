@@ -1,0 +1,8 @@
+<?php
+declare(strict_types=1);
+if(!isset($admin)||lg_site_profile()!=='network'||!has_permission('manage_content',$admin)){http_response_code(403);exit('Brak dostępu do losowań.');}
+?>
+<section class="panel"><h2>Codzienne Auto Losowania</h2><p>Osobny włącznik i osobne zgłoszenia dla każdego trybu. Codziennie o <strong>15:00</strong> czasu Polski/Berlin: <strong>3 różnych graczy po 1 kluczu</strong>. Przy mniej niż trzech uczestnikach zgłoszenia przechodzą na następny dzień.</p>
+<?php foreach(lhr_modes() as $modeServer=>$modeName):$auto=lhr_auto_config(db(),$modeServer);if(!$auto)continue;?>
+<div class="panel"><h3><?=e($modeName)?> — Codzienne Auto Losowania</h3><form method="post" class="form-grid"><?=csrf_field()?><input type="hidden" name="action" value="draw_auto_save"><input type="hidden" name="server_id" value="<?=$modeServer?>"><input type="hidden" name="config_revision" value="<?=(int)$auto['config_revision']?>"><label class="check"><input type="checkbox" name="enabled" value="1" <?=(int)$auto['enabled']?'checked':''?>> Włącz automatyczne losowania — <?=e($modeName)?></label><button class="btn primary">Zapisz <?=e($modeName)?></button></form><p>Stan: <strong><?=(int)$auto['enabled']?'włączone':'wyłączone'?></strong><?php if((int)$auto['enabled']&&(int)$auto['next_run_at']>0):?> · Następny termin: <?=e((new DateTimeImmutable('@'.$auto['next_run_at']))->setTimezone(new DateTimeZone('Europe/Berlin'))->format('d.m.Y H:i'))?><?php endif;?>.</p></div>
+<?php endforeach;?><p>Wyłączenie zachowuje aktualną rundę i zgłoszenia danego trybu. Klucz można wykorzystać wyłącznie w trybie wskazanym w losowaniu.</p></section>

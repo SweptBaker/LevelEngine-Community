@@ -1,0 +1,37 @@
+.cookie-note {
+    position: fixed;
+    z-index: 9;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    inset-inline: 12px;
+    max-width: 620px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    border: 1px solid #504357;
+    border-radius: 12px;
+    background: #211e2b;
+    color: #f3edf5;
+    box-shadow: 0 6px 22px #0006;
+    font-size: 13px;
+    line-height: 1.45;
+}
+.cookie-note[hidden] {display: none}
+.cookie-note p {margin: 0}
+.cookie-note a {color: #ffc394; text-decoration: underline}
+.cookie-note-close {
+    border: 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #ffae75;
+    color: #1d131b;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.cookie-note :focus-visible {outline: 2px solid #fff; outline-offset: 3px}
+@media (max-width: 670px) {
+    .hub-with-bottom-nav .cookie-note {bottom: calc(68px + env(safe-area-inset-bottom))}
+}

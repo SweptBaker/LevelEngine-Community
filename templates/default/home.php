@@ -1,0 +1,1 @@
+<?php if(in_array(lg_site_profile(),['generic','minecraft','mta'],true)){require __DIR__.'/home-legacy.php';return;}if(lg_site_profile()==='product'){require __DIR__.'/product-home.php';return;}require __DIR__.'/network-home.php'; ?>

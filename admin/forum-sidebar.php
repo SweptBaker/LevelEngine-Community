@@ -1,0 +1,4 @@
+<?php
+if(!isset($admin)||lg_site_profile()!=='network'||(!has_permission('moderate_forum',$admin)&&!has_permission('manage_forum',$admin)))return;
+$forumSections=['overview'=>'Przegląd','manage'=>'Zarządzanie forum','moderation'=>'Moderacja','reports'=>'Zgłoszenia','reputation'=>'Reputacja','settings'=>'Ustawienia'];
+?><div class="forum-subnav" style="margin:2px 0 10px 24px;border-left:1px solid #ffffff24;padding-left:10px"><?php foreach($forumSections as $key=>$label):if(in_array($key,['manage','settings','reputation'],true)&&!has_permission('manage_forum',$admin))continue;$selected=$tab==='forum'&&($_GET['section']??'overview')===$key;?><a class="side-link <?=$selected?'active':''?>" style="font-size:12px;padding:7px 12px" href="/admin/?tab=forum&amp;section=<?=e($key)?>"><?=e($label)?></a><?php endforeach;?></div>

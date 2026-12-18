@@ -1,0 +1,5 @@
+.le-youtube{display:block;max-width:720px;margin:14px 0;white-space:normal;overflow:hidden;border:1px solid #41434b;border-radius:14px;background:#101217;color:#eee}
+.le-youtube-play{display:block;width:100%;min-height:150px;aspect-ratio:16/9;border:0;background:linear-gradient(135deg,#27201c,#12151b);color:#ff9b45;font:600 18px system-ui;cursor:pointer;padding:18px}
+.le-youtube-play:hover{background:#30241b}.le-youtube-play:focus-visible{outline:3px solid #ff8800;outline-offset:-4px}
+.le-youtube iframe{display:block;width:100%;min-height:200px;aspect-ratio:16/9;border:0}
+.le-youtube-info{display:block;padding:10px 14px;font:12px/1.6 system-ui;color:#bfc1ca}.le-youtube-info a{color:#ffa55c}
